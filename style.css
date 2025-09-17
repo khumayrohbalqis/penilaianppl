@@ -1,0 +1,21 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #e6f0fa;
+}
+.card-summary {
+    background: #f7f9fc;
+    border-radius: 12px;
+    padding: 20px;
+    color: #1e3a8a;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    text-align: center;
+}
+.card-summary h5 {
+    font-weight: 600;
+}
+.card-summary span {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1e40af;
+}
